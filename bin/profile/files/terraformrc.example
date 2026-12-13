@@ -1,0 +1,4 @@
+# TEMPLATE di ~/.terraformrc — sostituisci CHANGE_ME con il tuo token GitLab.
+credentials "gitlab.com" {
+  token = "CHANGE_ME"
+}

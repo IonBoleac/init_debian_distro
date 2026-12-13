@@ -2,3 +2,9 @@
 venv/
 *.tar.gz
 **/.env
+
+# Segreti: non devono MAI finire in git
+profile-private*
+*.gpg
+**/90-secrets.zsh
+**/.terraformrc

@@ -1,0 +1,23 @@
+# Pacchetti apt "manuali" realmente usati (un nome per riga, # = commento).
+# Repo di terze parti (gcloud, terraform, tofu, helm, docker, azure) sono gestiti dagli installer in bin/install_softwares/.
+bash-completion
+bat
+bind9-dnsutils
+cron
+fzf
+git
+git-filter-repo
+gnupg
+jq
+most
+net-tools
+pandoc
+pipx
+python3-pip
+python3-venv
+tmux
+tree
+unzip
+wget
+yq
+zsh

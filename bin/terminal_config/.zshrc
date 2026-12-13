@@ -171,3 +171,6 @@ fi
 
 # Global variables
 export K9S_HOME="$HOME/.config/k9s"
+
+# Frammenti personali (PATH, env, completamenti, segreti): installati da `bin/profile.sh restore`
+for _f in "$HOME"/.zshrc.d/*.zsh(N); do source "$_f"; done; unset _f

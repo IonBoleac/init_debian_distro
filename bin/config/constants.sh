@@ -22,6 +22,13 @@ declare -A SOFTWARE_DETAILS=(
     ["k9s"]="install_k9s;wget;Kubernetes CLI to manage and observe your clusters in style.;https://github.com/derailed/k9s"
     ["argocd"]="install_argocd;wget;Argo CD CLI tool.;https://argo-cd.readthedocs.io/en/stable/cli_installation/"
     ["argocd-autopilot"]="install_argocd_autopilot;curl;Argo CD Autopilot CLI tool.;https://argoproj-labs.github.io/argocd-autopilot/"
+    ["GCloud"]="install_GCloud;apt;Google Cloud CLI with gke-gcloud-auth-plugin.;https://cloud.google.com/sdk/docs/install"
+    ["AzureCLI"]="install_AzureCLI;script;Microsoft Azure command-line interface.;https://learn.microsoft.com/cli/azure/"
+    ["HashiCorp"]="install_HashiCorp;apt;Terraform and Vault from the official HashiCorp apt repository.;https://developer.hashicorp.com/terraform/install"
+    ["OpenTofu"]="install_OpenTofu;script;Open-source Terraform fork (tofu), installed from the official deb repo.;https://opentofu.org/"
+    ["ClaudeCode"]="install_ClaudeCode;script;Claude Code CLI (native installer, goes in ~/.local/bin).;https://docs.claude.com/claude-code"
+    ["Poetry"]="install_Poetry;script;Python dependency manager, installed with pipx.;https://python-poetry.org/"
+    ["glab"]="install_glab;apt;GitLab command-line client.;https://gitlab.com/gitlab-org/cli"
     #["test"]="test;test;test;test"
 )
 export SOFTWARE_DETAILS

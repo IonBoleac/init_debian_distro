@@ -1,0 +1,6 @@
+# Riga gestita da init_debian_distro (profile.sh restore -> modulo "cron")
+0 * * * * rm -rf $HOME/.kube/cache >/dev/null 2>&1
+# Report settimanale dello spazio recuperabile (DRY-RUN: non cancella nulla)
+0 9 * * 1 $HOME/.local/bin/disk-cleanup >> $HOME/disk-cleanup.log 2>&1
+# Per pulire davvero in automatico (solo cache livello 1), decommenta:
+# 0 9 * * 1 $HOME/.local/bin/disk-cleanup --apply --yes >> $HOME/disk-cleanup.log 2>&1

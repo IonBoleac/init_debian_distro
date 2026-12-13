@@ -53,9 +53,10 @@ while true; do
     echo "3. Verify Constants"
     echo "4. Config Terminal"
     echo "5. Pre-flight Check"
+    echo "6. Profile (capture / restore: dotfiles, cron, WSL, segreti cifrati)"
     echo "9. Exit"
 
-    read -p "Choose an option [1-5, 9]: " choice
+    read -p "Choose an option [1-6, 9]: " choice
 
 
 
@@ -90,6 +91,12 @@ while true; do
         5)
             cd bin || exit 1
             ./preflight_check.sh
+            ;;
+        6)
+            cd bin || exit 1
+            read -p "Profile command (list | restore --dry-run | restore | capture): " pflags
+            # shellcheck disable=SC2086
+            ./profile.sh $pflags
             ;;
         9)
             echo "Goodbye!"
